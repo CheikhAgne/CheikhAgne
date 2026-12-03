@@ -40,17 +40,6 @@ I'm passionate about:
 
 My goal is to develop reliable, secure and intelligent technological solutions.
 
-
-**Areas of interest**
-
-- 🔐 Cybersecurity and Information Security
-- 🌐 Network and System Administration
-- 💻 Software Development
-- 📊 Data Science and Artificial Intelligence
-- ⚙️ IT Automation and Infrastructure
-
----
-
 ## 🛠️ Technologies & Tools
 
 | Category | Tools |
