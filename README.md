@@ -28,7 +28,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm *Cheikh Tidiane Agne*, a Master's student in Software Engineering with a strong interest in technology, innovation and problem-solving.
+Hello! I'm *Cheikh Tidiane Agne*, a Master's student in Software Engineering & Data Science with a strong interest in technology, innovation and problem-solving.
 
 I'm passionate about:
 
