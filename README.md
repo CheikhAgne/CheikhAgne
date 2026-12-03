@@ -1,40 +1,45 @@
-<!-- HEADER -->
+<!-- BANNIÈRE -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=200&section=header&text=Cheikh%20Tidiane%20Agne&fontSize=40&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Engineering%20%C2%B7%20Cybersecurity%20%C2%B7%20Data%20Science&descSize=16&descAlignY=62&descColor=BAE6FD"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F2C,35:312E81,70:7C3AED,100:22D3EE&height=230&section=header&text=CHEIKH%20TIDIANE%20AGNE&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20CYBERSECURITY%20%7C%20DATA%20SCIENCE&descSize=14&descAlignY=60&descColor=E0F2FE&animation=fadeIn"/>
+</p>
+
+<!-- BIENVENUE -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Cybersecurity+%7C+Networking;Data+Science+%26+Artificial+Intelligence" />
+</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Senegal-22D3EE?style=for-the-badge&logo=googlemaps&logoColor=22D3EE&labelColor=0A0F2C"/>
+  <img src="https://img.shields.io/badge/Status-Master's%20Student-A78BFA?style=for-the-badge&labelColor=0A0F2C"/>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-F472B6?style=for-the-badge&labelColor=0A0F2C"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Senegal-0B1F3A?style=flat-square&logo=googlemaps&logoColor=67E8F9"/>
-  <img src="https://img.shields.io/badge/Status-Master's%20Student-075985?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Open%20to-Opportunities-06B6D4?style=flat-square"/>
-</p>
-
-<p align="center">
-  <a href="#about">About</a> ·
-  <a href="#tech-stack">Tech Stack</a> ·
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#currently-learning">Learning</a> ·
-  <a href="#github-stats">Stats</a> ·
-  <a href="#contact">Contact</a>
+  <a href="#-about-me">About</a> ·
+  <a href="#-technologies--tools">Tech Stack</a> ·
+  <a href="#-featured-projects">Projects</a> ·
+  <a href="#-currently-learning">Learning</a> ·
+  <a href="#-github-statistics">Stats</a> ·
+  <a href="#-lets-connect">Contact</a>
 </p>
 
 ---
 
-## About
+## 👨‍💻 About Me
 
 Master's student in **Software Engineering**, with a strong focus on **cybersecurity**, networks and automation. I build reliable, secure and intelligent technical solutions, from detection pipelines to everyday tooling.
 
 **Areas of interest**
 
-- 🔐 Cybersecurity and information security
-- 🌐 Network and system administration
-- 💻 Software development
-- 📊 Data science and artificial intelligence
-- ⚙️ IT automation and infrastructure
+- 🔐 Cybersecurity and Information Security
+- 🌐 Network and System Administration
+- 💻 Software Development
+- 📊 Data Science and Artificial Intelligence
+- ⚙️ IT Automation and Infrastructure
 
 ---
 
-## Tech Stack
+## 🛠️ Technologies & Tools
 
 | Category | Tools |
 |:--|:--|
@@ -42,11 +47,11 @@ Master's student in **Software Engineering**, with a strong focus on **cybersecu
 | **Systems** | <img src="https://skillicons.dev/icons?i=linux,windows,docker,bash" align="center"/> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" align="center"/> |
 | **Dev Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode" align="center"/> |
-| **Security & Network** | <img src="https://img.shields.io/badge/Wazuh-005571?style=flat-square"/> <img src="https://img.shields.io/badge/pfSense-212121?style=flat-square"/> <img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/> |
+| **Security & Network** | <img src="https://img.shields.io/badge/Wazuh-3B82F6?style=flat-square&labelColor=0A0F2C"/> <img src="https://img.shields.io/badge/pfSense-A78BFA?style=flat-square&labelColor=0A0F2C"/> <img src="https://img.shields.io/badge/Cisco-22D3EE?style=flat-square&logo=cisco&logoColor=white&labelColor=0A0F2C"/> <img src="https://img.shields.io/badge/n8n-F472B6?style=flat-square&logo=n8n&logoColor=white&labelColor=0A0F2C"/> |
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 | Project | Stack | Highlights |
 |:--|:--|:--|
@@ -56,37 +61,43 @@ Master's student in **Software Engineering**, with a strong focus on **cybersecu
 
 ---
 
-## Currently Learning
+## 📚 Currently Learning
 
-- Advanced software engineering
-- Data science and artificial intelligence
+- Advanced Software Engineering
+- Data Science and Artificial Intelligence
 - Cybersecurity and SOC operations
 - Docker and infrastructure automation
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=CheikhAgne&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=06B6D4&icon_color=67E8F9&text_color=E2E8F0"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CheikhAgne&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=06B6D4&text_color=E2E8F0"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CheikhAgne&show_icons=true&theme=tokyonight&bg_color=0A0F2C&border_color=312E81&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CheikhAgne&layout=compact&theme=tokyonight&bg_color=0A0F2C&border_color=312E81&title_color=22D3EE&text_color=E2E8F0" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=CheikhAgne&theme=tokyonight&background=0A0F2C&border=312E81&ring=22D3EE&fire=F472B6&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=FFFFFF&sideLabels=A78BFA&dates=94A3B8"/>
 </p>
 
 ---
 
-## Contact
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/cheikh-tidiane-agne-85a31b42b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:cheikhagne921@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
-<p align="center"><i>Building skills today, creating solutions for tomorrow.</i></p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,35:7C3AED,70:312E81,100:0A0F2C&height=110&section=footer"/>
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:020617&height=90&section=footer"/>
+  <i>Building skills today, creating solutions for tomorrow.</i>
 </p>
