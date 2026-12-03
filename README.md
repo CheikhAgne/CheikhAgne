@@ -28,7 +28,18 @@
 
 ## 👨‍💻 About Me
 
-Master's student in **Software Engineering** with a strong focus on **cybersecurity**, networks and automation. I design and build reliable, secure and intelligent solutions, from threat-detection pipelines to everyday tooling.
+Hello! I'm *Cheikh Tidiane Agne*, a Master's student in Software Engineering with a strong interest in technology, innovation and problem-solving.
+
+I'm passionate about:
+
+- 🔐 Cybersecurity and Information Security
+- 🌐 Network and System Administration
+- 💻 Software Development
+- 📊 Data Science and Artificial Intelligence
+- ⚙️ IT Automation and Infrastructure
+
+My goal is to develop reliable, secure and intelligent technological solutions.
+
 
 **Areas of interest**
 
