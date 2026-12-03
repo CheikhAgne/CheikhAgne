@@ -11,7 +11,7 @@
 <h1 align="center">Hi, I'm Cheikh Tidiane Agne 👋</h1>
 
 <h3 align="center">
-  Software Engineering Student | Cybersecurity Enthusiast
+  Software Engineering Student | DATA Science AI
 </h3>
 
 <p align="center">
