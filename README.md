@@ -1,16 +1,40 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Cheikh Agne 👋</h1>
 
-<!--
-**CheikhAgne/CheikhAgne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Software Engineering Student | Cybersecurity Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 🎓 Master's student in Software Engineering
+- 🔐 Interested in Cybersecurity
+- 🌐 Network and System Administration
+- 💻 Software Development
+- 📍 Senegal
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** Python, Java, PHP, SQL, HTML, CSS, C
+- **Systems:** Linux, Windows
+- **Networking:** Cisco, VLAN, DHCP, DNS
+- **Security:** Wazuh, Pfsense,n8n
+- **Tools:** Git, GitHub, Docker
+
+### 🚀 Featured Projects
+
+- Intrusion Detection System using Wazuh and n8n
+- Network Administration Projects
+- Python Programming Projects
+
+### 🎯 Currently Learning
+
+- Advanced Python
+- Software Engineering
+- Cybersecurity
+- Data Science
+
+---
+
+<h3 align="center">Let's build something great! 🚀</h3>
