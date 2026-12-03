@@ -15,14 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="#-about-me">About</a> ·
-  <a href="#-technologies--tools">Tech Stack</a> ·
-  <a href="#-featured-projects">Projects</a> ·
-  <a href="#-currently-learning">Learning</a> ·
-  <a href="#-github-statistics">Stats</a> ·
-  <a href="#-lets-connect">Contact</a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-about-me"><img src="https://img.shields.io/badge/ABOUT-0891B2?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-technologies--tools"><img src="https://img.shields.io/badge/TECH%20STACK-2563EB?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-featured-projects"><img src="https://img.shields.io/badge/PROJECTS-4F46E5?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-currently-learning"><img src="https://img.shields.io/badge/LEARNING-7C3AED?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-github-statistics"><img src="https://img.shields.io/badge/STATS-9333EA?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-lets-connect"><img src="https://img.shields.io/badge/CONTACT-DB2777?style=for-the-badge"/></a>
 </p>
-
 ---
 
 ## 👨‍💻 About Me
