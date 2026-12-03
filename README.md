@@ -1,9 +1,9 @@
-<!-- BANNIÈRE -->
+<!-- BANNER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F2C,35:312E81,70:7C3AED,100:22D3EE&height=230&section=header&text=CHEIKH%20TIDIANE%20AGNE&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20DATA%20SCIENCE&descSize=14&descAlignY=60&descColor=E0F2FE&animation=fadeIn"/>
 </p>
 
-<!-- BIENVENUE -->
+<!-- WELCOME -->
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Data+Science+%26+Artificial+Intelligence;Cybersecurity+%7C+Networking" />
 </h1>
@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-F472B6?style=for-the-badge&labelColor=0A0F2C"/>
 </p>
 
+<!-- NAVIGATION -->
 <p align="center">
   <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-about-me"><img src="https://img.shields.io/badge/ABOUT-0891B2?style=for-the-badge"/></a>
   <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-technologies--tools"><img src="https://img.shields.io/badge/TECH%20STACK-2563EB?style=for-the-badge"/></a>
@@ -22,11 +23,12 @@
   <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-github-statistics"><img src="https://img.shields.io/badge/STATS-9333EA?style=for-the-badge"/></a>
   <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-lets-connect"><img src="https://img.shields.io/badge/CONTACT-DB2777?style=for-the-badge"/></a>
 </p>
+
 ---
 
 ## 👨‍💻 About Me
 
-Master's student in **Software Engineering**, with a strong focus on **cybersecurity**, networks and automation. I build reliable, secure and intelligent technical solutions, from detection pipelines to everyday tooling.
+Master's student in **Software Engineering** with a strong focus on **cybersecurity**, networks and automation. I design and build reliable, secure and intelligent solutions, from threat-detection pipelines to everyday tooling.
 
 **Areas of interest**
 
@@ -54,9 +56,9 @@ Master's student in **Software Engineering**, with a strong focus on **cybersecu
 
 | Project | Stack | Highlights |
 |:--|:--|:--|
-| **🔐 Intrusion Detection & Alert Automation** | Wazuh · n8n · Windows · Linux | Deployment of a detection and monitoring system, security event collection, Wazuh–n8n integration via webhooks, automated alert workflows |
-| **🌐 Network Administration** | Cisco · VLAN · DHCP · DNS · GNS3 | Network configuration, VLAN segmentation and IP addressing, network services and connectivity troubleshooting |
-| **💻 Programming & Automation** | Python · Java · SQL | Applications and programming exercises, automation scripts, practical IT projects |
+| **🔐 Intrusion Detection & Alert Automation** | Wazuh · n8n · Windows · Linux | Deployed an intrusion detection and monitoring system, collected and monitored security events, and integrated Wazuh with n8n through webhooks to automate security alert workflows |
+| **🌐 Network Administration** | Cisco · VLAN · DHCP · DNS · GNS3 | Configured and administered networks with VLAN segmentation and IP addressing, and troubleshot network services and connectivity issues |
+| **💻 Programming & Automation** | Python · Java · SQL | Built applications and programming exercises, wrote automation scripts, and completed hands-on IT projects |
 
 ---
 
