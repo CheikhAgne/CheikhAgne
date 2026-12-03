@@ -11,7 +11,7 @@
 <!-- ================================================= -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Cybersecurity+Enthusiast;Data+Science+%26+AI+Enthusiast;Network+%26+System+Administration" alt="Welcome animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Data+Science+%26+AI;Cybersecurity+Enthusiast;Network+%26+System+Administration" alt="Welcome animation"/>
 </p>
 
 <h1 align="center">
