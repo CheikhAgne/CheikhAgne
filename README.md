@@ -22,7 +22,7 @@
   <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-github-statistics"><img src="https://img.shields.io/badge/STATS-40A0ED?style=for-the-badge"/></a>
   <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-lets-connect"><img src="https://img.shields.io/badge/CONTACT-22D3EE?style=for-the-badge"/></a>
 </p>
-## 👨‍💻 About Me
+👨‍💻 About Me 
 
 Hello! I'm *Cheikh Tidiane Agne*, a Master's student in Software Engineering & Data Science with a strong interest in technology, innovation and problem-solving.
 
