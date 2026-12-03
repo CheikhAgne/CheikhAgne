@@ -14,16 +14,14 @@
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-F472B6?style=for-the-badge&labelColor=0A0F2C"/>
 </p>
 
-<!-- NAVIGATION -->
 <p align="center">
-  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-about-me"><img src="https://img.shields.io/badge/ABOUT-0891B2?style=for-the-badge"/></a>
-  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-technologies--tools"><img src="https://img.shields.io/badge/TECH%20STACK-2563EB?style=for-the-badge"/></a>
-  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-featured-projects"><img src="https://img.shields.io/badge/PROJECTS-4F46E5?style=for-the-badge"/></a>
-  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-currently-learning"><img src="https://img.shields.io/badge/LEARNING-7C3AED?style=for-the-badge"/></a>
-  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-github-statistics"><img src="https://img.shields.io/badge/STATS-9333EA?style=for-the-badge"/></a>
-  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-lets-connect"><img src="https://img.shields.io/badge/CONTACT-DB2777?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-about-me"><img src="https://img.shields.io/badge/ABOUT-312E81?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-technologies--tools"><img src="https://img.shields.io/badge/TECH%20STACK-5734B7?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-featured-projects"><img src="https://img.shields.io/badge/PROJECTS-7C3AED?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-currently-learning"><img src="https://img.shields.io/badge/LEARNING-5E6DED?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-github-statistics"><img src="https://img.shields.io/badge/STATS-40A0ED?style=for-the-badge"/></a>
+  <a href="https://github.com/CheikhAgne/CheikhAgne/blob/main/README.md#-lets-connect"><img src="https://img.shields.io/badge/CONTACT-22D3EE?style=for-the-badge"/></a>
 </p>
-
 ---
 
 ## 👨‍💻 About Me
