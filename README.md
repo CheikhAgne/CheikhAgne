@@ -5,7 +5,7 @@
 
 <!-- BIENVENUE -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Cybersecurity+%7C+Networking;Data+Science+%26+Artificial+Intelligence" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Data+Science+%26+Artificial+Intelligence;Cybersecurity+%7C+Networking" />
 </h1>
 
 <p align="center">
