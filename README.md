@@ -7,7 +7,7 @@
 <!-- ================= TYPING ANIMATION ================= -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Data+Science+%26+AI+Enthusiast;Cybersecurity+Enthusiast;Network+%26+System+Administration" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Student;Data+Science+%26+AI;Cybersecurity+Enthusiast;Network+%26+System+Administration" />
 </p>
 
 <h1 align="center">Hi, I'm Cheikh Tidiane Agne 👋</h1>
