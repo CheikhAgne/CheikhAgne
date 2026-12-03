@@ -1,6 +1,6 @@
 <!-- BANNIÈRE -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F2C,35:312E81,70:7C3AED,100:22D3EE&height=230&section=header&text=CHEIKH%20TIDIANE%20AGNE&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20CYBERSECURITY%20%7C%20DATA%20SCIENCE&descSize=14&descAlignY=60&descColor=E0F2FE&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F2C,35:312E81,70:7C3AED,100:22D3EE&height=230&section=header&text=CHEIKH%20TIDIANE%20AGNE&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20DATA%20SCIENCE&descSize=14&descAlignY=60&descColor=E0F2FE&animation=fadeIn"/>
 </p>
 
 <!-- BIENVENUE -->
